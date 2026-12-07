@@ -43,7 +43,7 @@ My role sits at the intersection of Senior SDET, Test Infrastructure, DevOps and
 
 ## 🚀 Featured project
 
-### [Agents Playground](https://github.com/asaf-1/Agents-Playground)
+### [Agents-Sandbox](https://github.com/asaf-1/Agents-Sandbox)
 
 An end-to-end QA automation platform built around a practice bank with 44 planted bugs.
 
@@ -53,7 +53,7 @@ An end-to-end QA automation platform built around a practice bank with 44 plante
 
 <p>
   <a href="https://agents-playground-app.onrender.com/app"><img src="https://img.shields.io/badge/Live_demo-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Live demo" /></a>
-  <a href="https://github.com/asaf-1/Agents-Playground"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
+  <a href="https://github.com/asaf-1/Agents-Sandbox"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
 </p>
 
 ## 💻 Tech stack
