@@ -1,54 +1,66 @@
-<h1 align="center">Asaf Nuri</h1>
+<a href="https://asaf-1.github.io/asaf-1/portfolio/asaf-nuri-portfolio1.html">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img alt="Asaf Nuri. Quality Platform Engineer · Senior SDET · Test Infrastructure. Tel Aviv, Israel" src="./assets/banner-light.svg" width="100%"></picture>
+</a>
 
-<h3 align="center">Quality Platform Engineer · Senior SDET · Test Infrastructure</h3>
+I build automation infrastructure that turns complex product ecosystems into reliable, actionable release signals.
 
-<p align="center">
-  I build automation infrastructure that turns complex product ecosystems into reliable, actionable release signals.
-</p>
-
-<p align="center">
+<p>
   <a href="https://www.linkedin.com/in/asaf-nuri/"><img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:asafnuriqa@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://asaf-1.github.io/asaf-1/portfolio/asaf-nuri-portfolio1.html"><img src="https://img.shields.io/badge/Portfolio-00e5b0?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
   <a href="https://github.com/asaf-1/asaf-1/blob/main/STATS.md"><img src="https://img.shields.io/badge/GitHub_Stats-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Stats" /></a>
 </p>
 
-<p align="center">📍 Tel Aviv, Israel &nbsp;·&nbsp; 📞 +972-52-4200706 &nbsp;·&nbsp; ✉️ asafnuriqa@gmail.com</p>
+<p>📍 Tel Aviv, Israel &nbsp;·&nbsp; 📞 +972-52-4200706 &nbsp;·&nbsp; ✉️ asafnuriqa@gmail.com</p>
 
----
-
-## 👋 About me
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-about-dark.svg"><img alt="" src="./assets/head-about-light.svg" height="24" align="top"></picture>&nbsp; About me
 
 With 6 years of experience across SaaS, Multi-Tenant, E-Commerce, and WMS platforms, I specialize in taking automation from an empty repository to a production-ready engineering platform. My work covers test architecture, Playwright and TypeScript, isolated Docker execution, test-data management, parallelization, CI/CD integration and quality gates, failure diagnostics, and reporting.
 
 My role sits at the intersection of Senior SDET, Test Infrastructure, DevOps and Quality Engineering. I build scalable systems that reduce manual regression, identify integration failures earlier, improve release confidence, and give Engineering and Product teams clear information they can act on.
 
-## 🛠️ What I deliver
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-deliver-dark.svg"><img alt="" src="./assets/head-deliver-light.svg" height="24" align="top"></picture>&nbsp; What I deliver
 
-**Automation platforms**
-- Scalable automation platforms built from scratch and designed for team-wide adoption.
-- Multi-tenant Playwright automation for SaaS, commerce, and operational platforms
-- Reliable release coverage across UI, API, Frontend, backend, data, and cross-system workflows.
-- Business-flow coverage across UI/UX, API, backend, data, permissions, tenant switching, packages, and licensing
+<table>
+<tr>
+<td width="64" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/theme-platforms-dark.svg"><img alt="" src="./assets/theme-platforms-light.svg" width="48"></picture></td>
+<td valign="top"><b>Automation platforms</b>
+<ul>
+<li>Scalable automation platforms built from scratch and designed for team-wide adoption.</li>
+<li>Multi-tenant Playwright automation for SaaS, commerce, and operational platforms</li>
+<li>Reliable release coverage across UI, API, Frontend, backend, data, and cross-system workflows.</li>
+<li>Business-flow coverage across UI/UX, API, backend, data, permissions, tenant switching, packages, and licensing</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="64" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/theme-pipelines-dark.svg"><img alt="" src="./assets/theme-pipelines-light.svg" width="48"></picture></td>
+<td valign="top"><b>Pipelines and quality gates</b>
+<ul>
+<li>Dockerized, isolated, and parallel test execution integrated into CI/CD quality gates.</li>
+<li>Test-data provisioning and cleanup designed for repeatable and parallel-safe execution.</li>
+<li>Actionable failure diagnostics and reporting that help Engineering and Product make faster release decisions.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="64" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/theme-apis-dark.svg"><img alt="" src="./assets/theme-apis-light.svg" width="48"></picture></td>
+<td valign="top"><b>APIs, performance and AI</b>
+<ul>
+<li>REST, GraphQL, Swagger / OpenAPI, Postman, curl, Auth / JWT, and role-based validation scenarios</li>
+<li>Performance, load and stress testing with k6, JMeter, and Grafana-oriented reporting</li>
+<li>AI-assisted (agentic AI) workflows that improve test generation, analysis, regression planning, documentation, and orchestration.</li>
+</ul>
+</td>
+</tr>
+</table>
 
-**Pipelines and quality gates**
-- Dockerized, isolated, and parallel test execution integrated into CI/CD quality gates.
-- Test-data provisioning and cleanup designed for repeatable and parallel-safe execution.
-- Actionable failure diagnostics and reporting that help Engineering and Product make faster release decisions.
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-featured-dark.svg"><img alt="" src="./assets/head-featured-light.svg" height="24" align="top"></picture>&nbsp; Featured project
 
-**APIs, performance and AI**
-- REST, GraphQL, Swagger / OpenAPI, Postman, curl, Auth / JWT, and role-based validation scenarios
-- Performance, load and stress testing with k6, JMeter, and Grafana-oriented reporting
-- AI-assisted (agentic AI) workflows that improve test generation, analysis, regression planning, documentation, and orchestration.
+<p><a href="https://github.com/asaf-1/Agents-Sandbox"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-agents-sandbox-dark.svg"><img alt="Agents-Sandbox: an end-to-end QA automation platform built around a practice bank" src="./assets/repo-agents-sandbox-light.svg" width="100%"></picture></a></p>
 
-## 🚀 Featured project
-
-### [Agents-Sandbox](https://github.com/asaf-1/Agents-Sandbox)
-
-An end-to-end QA automation platform built around a practice bank with 44 planted bugs.
-
-- 670+ Playwright tests, with AI agents that heal and diagnose failures
-- A remote test runner and k6 load tests
+- 780+ Playwright tests and a pytest suite, with AI agents that heal and diagnose failures
+- A practice bank with 54 planted bugs, a remote test runner and k6 load tests
 - CI/CD with pre-merge gates, post-merge canaries, and a Kubernetes canary on a cluster built with Terraform
 
 <p>
@@ -56,7 +68,14 @@ An end-to-end QA automation platform built around a practice bank with 44 plante
   <a href="https://github.com/asaf-1/Agents-Sandbox"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
 </p>
 
-## 💻 Tech stack
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-more-dark.svg"><img alt="" src="./assets/head-more-light.svg" height="24" align="top"></picture>&nbsp; More projects
+
+<p>
+<a href="https://github.com/asaf-1/DevOps-Platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-devops-platform-dark.svg"><img alt="DevOps-Platform: internal developer platform on Terraform and Kubernetes" src="./assets/repo-devops-platform-light.svg" width="48%"></picture></a>&nbsp;
+<a href="https://github.com/asaf-1/Playwright-CSharp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-playwright-csharp-dark.svg"><img alt="Playwright-CSharp: C# and Playwright for .NET tests" src="./assets/repo-playwright-csharp-light.svg" width="48%"></picture></a>
+</p>
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-stack-dark.svg"><img alt="" src="./assets/head-stack-light.svg" height="24" align="top"></picture>&nbsp; Tech stack
 
 | Area | Tools |
 | --- | --- |
