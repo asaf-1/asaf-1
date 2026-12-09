@@ -1,5 +1,5 @@
 <a href="https://asaf-1.github.io/asaf-1/portfolio/asaf-nuri-portfolio1.html">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img alt="Asaf Nuri. Quality Platform Engineer · Senior SDET · Test Infrastructure. Tel Aviv, Israel" src="./assets/banner-light.svg" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img alt="Asaf Nuri. Quality Platform Engineer · Senior SDET · Test Infrastructure" src="./assets/banner-light.svg" width="100%"></picture>
 </a>
 
 I build automation infrastructure that turns complex product ecosystems into reliable, actionable release signals.
