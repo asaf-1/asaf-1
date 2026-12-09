@@ -2,8 +2,6 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img alt="Asaf Nuri. Quality Platform Engineer · Senior SDET · Test Infrastructure. Tel Aviv, Israel · +972-52-4200706 · asafnuriqa@gmail.com" src="./assets/banner-light.svg" width="100%"></picture>
 </a>
 
-I build automation infrastructure that turns complex product ecosystems into reliable, actionable release signals.
-
 <p>
   <a href="https://www.linkedin.com/in/asaf-nuri/"><img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:asafnuriqa@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -12,6 +10,8 @@ I build automation infrastructure that turns complex product ecosystems into rel
 </p>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-about-dark.svg"><img alt="" src="./assets/head-about-light.svg" height="24" align="top"></picture>&nbsp; About me
+
+I build automation infrastructure that turns complex product ecosystems into reliable, actionable release signals.
 
 With 6 years of experience across SaaS, Multi-Tenant, E-Commerce, and WMS platforms, I specialize in taking automation from an empty repository to a production-ready engineering platform. My work covers test architecture, Playwright and TypeScript, isolated Docker execution, test-data management, parallelization, CI/CD integration and quality gates, failure diagnostics, and reporting.
 
