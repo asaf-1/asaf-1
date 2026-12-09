@@ -1,5 +1,5 @@
 <a href="https://asaf-1.github.io/asaf-1/portfolio/asaf-nuri-portfolio1.html">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img alt="Asaf Nuri. Quality Platform Engineer · Senior SDET · Test Infrastructure. Tel Aviv, Israel" src="./assets/banner-light.svg" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img alt="Asaf Nuri. Quality Platform Engineer · Senior SDET · Test Infrastructure" src="./assets/banner-light.svg" width="100%"></picture>
 </a>
 
 I build automation infrastructure that turns complex product ecosystems into reliable, actionable release signals.
@@ -11,7 +11,7 @@ I build automation infrastructure that turns complex product ecosystems into rel
   <a href="https://github.com/asaf-1/asaf-1/blob/main/STATS.md"><img src="https://img.shields.io/badge/GitHub_Stats-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Stats" /></a>
 </p>
 
-<p>📞 +972-52-4200706 &nbsp;·&nbsp; ✉️ asafnuriqa@gmail.com</p>
+<p>📍 Tel Aviv, Israel &nbsp;·&nbsp; 📞 +972-52-4200706 &nbsp;·&nbsp; ✉️ asafnuriqa@gmail.com</p>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-about-dark.svg"><img alt="" src="./assets/head-about-light.svg" height="24" align="top"></picture>&nbsp; About me
 
