@@ -15,7 +15,7 @@ I build automation infrastructure that turns complex product ecosystems into rel
 
 With 6 years of experience across SaaS, Multi-Tenant, E-Commerce, and WMS platforms, I specialize in taking automation from an empty repository to a production-ready engineering platform. My work covers test architecture, Playwright and TypeScript, isolated Docker execution, test-data management, parallelization, CI/CD integration and quality gates, failure diagnostics, and reporting.
 
-My role sits at the intersection of Senior SDET, Test Infrastructure, DevOps and Quality Engineering. I build scalable systems that reduce manual regression, identify integration failures earlier, improve release confidence, and give Engineering and Product teams clear information they can act on.
+My role sits at the intersection of Senior SDET, Test Infrastructure, DevOps/DevSecOps and Quality Engineering. I build scalable systems that reduce manual regression, identify integration failures earlier, improve release confidence, and give Engineering and Product teams clear information they can act on.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-deliver-dark.svg"><img alt="" src="./assets/head-deliver-light.svg" height="24" align="top"></picture>&nbsp; What I deliver
 
@@ -38,6 +38,17 @@ My role sits at the intersection of Senior SDET, Test Infrastructure, DevOps and
 <li>Dockerized, isolated, and parallel test execution integrated into CI/CD quality gates.</li>
 <li>Test-data provisioning and cleanup designed for repeatable and parallel-safe execution.</li>
 <li>Actionable failure diagnostics and reporting that help Engineering and Product make faster release decisions.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="64" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/theme-security-dark.svg"><img alt="" src="./assets/theme-security-light.svg" width="48"></picture></td>
+<td valign="top"><b>Infrastructure and security (DevSecOps)</b>
+<ul>
+<li>Infrastructure as code with Terraform: Kubernetes clusters, ingress and repository settings built and checked as code.</li>
+<li>Kubernetes canaries after every merge, so a release is proven in a real cluster before anyone relies on it.</li>
+<li>Security built into the pipeline: OWASP ZAP and Trivy scans, checksum-verified tools, least-privilege workflows, and secrets that are never written down.</li>
+<li>Hardened workloads: non-root, read-only containers with network policies.</li>
 </ul>
 </td>
 </tr>
