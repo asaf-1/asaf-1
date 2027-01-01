@@ -69,7 +69,7 @@ My role sits at the intersection of Senior SDET, Test Infrastructure, DevOps/Dev
 
 <p><a href="https://github.com/asaf-1/Agents-Sandbox"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-agents-sandbox-dark.svg"><img alt="Agents-Sandbox: an end-to-end QA automation platform built around a practice bank" src="./assets/repo-agents-sandbox-light.svg" width="100%"></picture></a></p>
 
-- 975 Playwright tests and a pytest suite, with AI agents that heal and diagnose failures
+- 977 Playwright tests and a pytest suite, with AI agents that heal and diagnose failures
 - A practice bank with 60 planted bugs, a remote test runner and k6 load tests
 - Two Android apps, the bank and the test runner, tested with Appium on an emulator
 - CI/CD with pre-merge gates, post-merge canaries, and a Kubernetes canary on a cluster built with Terraform
